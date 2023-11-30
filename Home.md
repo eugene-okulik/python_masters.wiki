@@ -1,6 +1,7 @@
 Welcome to the python_masters wiki!
 
 Результат работы выкладываем в Github https://github.com/eugene-okulik/python_masters   
+Каждое домашнее задание должно находиться в отдельной ветке.  
 Для этого:  
 * Переходим в ветку main
 * Получаем последнюю версию ветки (git pull)  
